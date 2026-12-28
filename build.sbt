@@ -9,7 +9,7 @@ ThisBuild / crossScalaVersions := Seq(
   scalaVersion.value,
   scala_2_12,
 )
-val awsSdk2Version = "2.59.10"
+val awsSdk2Version = "2.59.16"
 
 lazy val root = (project in file("."))
   .settings(
